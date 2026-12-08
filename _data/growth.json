@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-08",
   "repositories": [
     {
       "name": "ScriptWidget",
       "repo": "everettjf/scriptwidget",
-      "stars": 306,
+      "stars": 312,
       "priority": "core"
     },
     {
@@ -84,6 +84,10 @@
     {
       "date": "2026-12-01",
       "total_stars": 353
+    },
+    {
+      "date": "2026-12-08",
+      "total_stars": 359
     }
   ]
 }
