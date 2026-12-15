@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-15",
   "repositories": [
     {
       "name": "ScriptWidget",
       "repo": "everettjf/scriptwidget",
-      "stars": 312,
+      "stars": 315,
       "priority": "core"
     },
     {
       "name": "TypeTide",
       "repo": "everettjf/typetide",
-      "stars": 40,
+      "stars": 41,
       "priority": "core"
     },
     {
@@ -88,6 +88,10 @@
     {
       "date": "2026-12-08",
       "total_stars": 359
+    },
+    {
+      "date": "2026-12-15",
+      "total_stars": 363
     }
   ]
 }
