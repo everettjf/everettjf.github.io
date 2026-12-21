@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-21",
   "repositories": [
     {
       "name": "ScriptWidget",
       "repo": "everettjf/scriptwidget",
-      "stars": 315,
+      "stars": 322,
       "priority": "core"
     },
     {
@@ -16,7 +16,7 @@
     {
       "name": "Remoboard",
       "repo": "everettjf/remoboard",
-      "stars": 7,
+      "stars": 8,
       "priority": "established"
     }
   ],
@@ -92,6 +92,10 @@
     {
       "date": "2026-12-15",
       "total_stars": 363
+    },
+    {
+      "date": "2026-12-21",
+      "total_stars": 371
     }
   ]
 }
